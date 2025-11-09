@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: linear-gradient(to bottom, #a1d9ff, #ffffff);
+  color: #03396c;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  width: 100%;
+  max-width: 900px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+
+.units {
+  background-color: #0277bd;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+.units:hover {
+  background-color: #01579b;
+}
+
+/* Main */
+main {
+  width: 100%;
+  max-width: 900px;
+  text-align: center;
+}
+
+h1 {
+  margin-top: 20px;
+  font-size: 1.8rem;
+}
+
+/* Search */
+.search-box {
+  margin: 20px 0;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.search-box input {
+  width: 60%;
+  padding: 10px;
+  border: 2px solid #0277bd;
+  border-radius: 10px;
+  outline: none;
+}
+
+.search-box button {
+  background-color: #0277bd;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.search-box button:hover {
+  background-color: #01579b;
+}
+
+/* Weather Card */
+.weather-card {
+  background-color: white;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  margin: 20px auto;
+}
+
+.weather-card .main-info h2 {
+  color: #01579b;
+}
+
+.temperature {
+  font-size: 2rem;
+  margin: 10px 0;
+}
+
+.details {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 15px;
+}
+
+.details div {
+  background: #e3f2fd;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+/* Forecasts */
+.forecast, .hourly {
+  margin: 30px 0;
+}
+
+.days, .hours {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.day {
+  background: white;
+  padding: 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  width: 90px;
+}
+
+.hours div {
+  background: white;
+  padding: 8px 12px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
